@@ -1,0 +1,9 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large intermediate HTML builds (keep final PDFs, Markdowns, and Assets)
+outputs/기말과업_1주차_제출물.html
+outputs/기말과업_2주차_제출물.html
+outputs/contents/archive_v1/
